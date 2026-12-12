@@ -55,6 +55,22 @@ Fora do expediente, o hobby é entender hardware fechado por dentro: capturar tr
 
 <br>
 
+## 🔐 Segurança da informação
+
+Interesse próprio por cibersegurança e hacking ético, com cursos concluídos:
+
+<table>
+<tr><td>🛡️</td><td><strong>Técnicas de Invasão</strong> — Grupo Fragax Tecnologia (jan/2020 – jan/2021)</td></tr>
+<tr><td>🧑‍💻</td><td><strong>Hacker Ético Associado</strong></td></tr>
+<tr><td>🔒</td><td><strong>Fundamentos em Cibersegurança</strong></td></tr>
+<tr><td>✅</td><td><strong>Boas Práticas de Cibersegurança</strong></td></tr>
+<tr><td>🌐</td><td><strong>Fundamentos em Redes</strong></td></tr>
+</table>
+
+<img src="https://img.shields.io/badge/Pentest-000000?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="Pentest"> <img src="https://img.shields.io/badge/Ethical%20Hacking-000000?style=flat-square&logo=linux&logoColor=9FEF00" alt="Ethical Hacking"> <img src="https://img.shields.io/badge/Kali%20Linux-000000?style=flat-square&logo=kalilinux&logoColor=557C94" alt="Kali Linux">
+
+<br>
+
 ## 🛠️ Stack e ferramentas
 
 **Protheus / ERP**
@@ -72,6 +88,19 @@ Fora do expediente, o hobby é entender hardware fechado por dentro: capturar tr
 <br>
 
 ## 📊 GitHub
+
+**Atividade (gráfico real, puxado direto do histórico de commits):**
+
+<div align="center">
+<img src="https://ghchart.rshah.org/2AA198/julioc-barros" alt="Calendário de contribuições" />
+</div>
+
+**Linguagens e produtividade (gráfico de barras):**
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=julioc-barros&theme=tokyonight" alt="Linguagens mais commitadas" height="200" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=julioc-barros&theme=tokyonight&utcOffset=-3" alt="Horário mais produtivo" height="200" />
+</div>
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=julioc-barros&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&icon_color=2AA198" alt="GitHub stats" height="165" />
