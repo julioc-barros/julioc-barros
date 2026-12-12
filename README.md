@@ -1,44 +1,89 @@
-<h1 align="center">Julio Barros</h1>
+<div align="center">
 
-<p align="center">
-  Gestor de TI na <strong>Kropneus</strong> · Desenvolvedor Protheus (ADVPL/TLPP) · Engenharia reversa de hardware nas horas vagas
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2AA198&center=true&vCenter=true&width=600&lines=Gestor+de+TI+%40+Kropneus;Dev+Protheus+(ADVPL%2FTLPP);Engenharia+reversa+de+hardware+%3A)" alt="typing banner" />
+
+<p>
+  <a href="https://www.linkedin.com/in/julio-cesar-3b751a1a7/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/julio-cesar-3b751a1a7/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+</div>
 
----
+<br>
 
-### Quem eu sou
+## 👋 Quem eu sou
 
-Sou Bacharel em Ciência da Computação ([UNIFG](https://www.unifg.edu.br/), 2024) e hoje cuido da TI de uma distribuidora de pneus e peças — o que, na prática, significa duas coisas: manter o ERP Protheus (TOTVS) funcionando e evoluindo em ADVPL/TLPP, e usar agentes de IA para automatizar boa parte do trabalho operacional do setor (compilação, integrações, suporte, documentação).
+Bacharel em Ciência da Computação ([UNIFG](https://www.unifg.edu.br/), 2024). Cuido da TI de uma distribuidora de pneus e peças: mantenho o ERP Protheus (TOTVS) em ADVPL/TLPP e uso agentes de IA pra automatizar boa parte do trabalho operacional do setor.
 
-Fora do expediente, meu interesse de verdade é **entender como um hardware fechado funciona por dentro** — capturar tráfego, decompilar firmware/apps, remontar o protocolo byte a byte e escrever um driver ou app do zero que fale a mesma língua do dispositivo, sem depender do software oficial.
+Fora do expediente, o hobby é entender hardware fechado por dentro: capturar tráfego, decompilar firmware, remontar o protocolo byte a byte e escrever um driver ou app do zero que fale a mesma língua do dispositivo — sem o software oficial.
 
-### Formação
+<br>
 
-- 🎓 Bacharelado em Ciência da Computação — Centro Universitário dos Guararapes (UNIFG), 2023/2024
-- 📜 Pós-graduação (MBE) em Gestão de Redes
-- 📜 Especialização em Gestão de TI
+## 🎓 Formação
 
-### Projetos em destaque
+<table>
+<tr><td>🎓</td><td><strong>Ciência da Computação</strong> (Bacharelado) — Centro Universitário dos Guararapes (UNIFG), 2023/2024</td></tr>
+<tr><td>📡</td><td><strong>Gestão de Redes</strong> — Pós-graduação (MBE)</td></tr>
+<tr><td>🖥️</td><td><strong>Gestão de TI</strong> — Especialização</td></tr>
+</table>
 
-| Projeto | O que é |
-|---|---|
-| 🖱️ **MouseHub** | Driver independente em Rust para mouses gamer (Redragon M815, Attack Shark X11) sem suporte decente no Windows — protocolo USB/2.4G reverso-engenheirado por decompilação e instrumentação com Frida, confirmado byte a byte no hardware real. *(em breve — repositório ainda privado)* |
-| 🏍️ **MotoBridge** | App de iPhone que manda navegação (MapKit) e telemetria para o painel BLE de uma Shineray Urban 150, sem o app oficial — protocolo binário proprietário descoberto a partir de captura de tráfego BLE/WiFi real. *(em breve — repositório ainda privado)* |
-| 📄 **html2pdf-advpl-tlpp** | Conversor de HTML+CSS para PDF escrito 100% em ADVPL/TLPP para o Protheus — sem navegador, sem `wkhtmltopdf`, sem nada instalado no servidor. *(ainda não publicado)* |
-| 📬 [**imap-mail-mcp**](https://github.com/julioc-barros/imap-mail-mcp) | Servidor MCP que conecta IA (Claude e outros) a qualquer caixa de e-mail IMAP/SMTP — multiconta, sem depender de serviço de terceiro. |
-| 🧹 [**CleanWin**](https://github.com/julioc-barros/CleanWin) | Ferramenta em PowerShell com interface gráfica para manutenção e suporte técnico de Windows: limpeza, diagnóstico e automação de tarefas que normalmente um técnico faria na mão. |
+<br>
 
-### Stack e ferramentas
+## 🚀 Projetos em destaque
 
-**Protheus / ERP:** ADVPL, TLPP, MVC, REST (TLPP), SQL Server
-**Sistemas e automação:** Rust, Swift (iOS), PowerShell, Python
-**Engenharia reversa:** análise de tráfego BLE/USB/Wi-Fi, decompilação, instrumentação (Frida)
-**IA e agentes:** orquestração de agentes de IA (Claude Code) para automação de TI, MCP
+<table>
+<tr>
+<td width="60" align="center">🖱️</td>
+<td><strong>MouseHub</strong><br>Driver independente em Rust para mouses gamer (Redragon M815, Attack Shark X11) sem suporte decente no Windows — protocolo USB/2.4G reverso-engenheirado por decompilação e instrumentação com Frida, confirmado byte a byte no hardware real.<br><sub><em>em breve — repositório ainda privado</em></sub></td>
+</tr>
+<tr>
+<td align="center">🏍️</td>
+<td><strong>MotoBridge</strong><br>App de iPhone que manda navegação (MapKit) e telemetria para o painel BLE de uma Shineray Urban 150, sem o app oficial — protocolo binário proprietário descoberto a partir de captura de tráfego BLE/WiFi real.<br><sub><em>em breve — repositório ainda privado</em></sub></td>
+</tr>
+<tr>
+<td align="center">📄</td>
+<td><strong>html2pdf-advpl-tlpp</strong><br>Conversor de HTML+CSS para PDF escrito 100% em ADVPL/TLPP para o Protheus — sem navegador, sem <code>wkhtmltopdf</code>, sem nada instalado no servidor.<br><sub><em>ainda não publicado</em></sub></td>
+</tr>
+<tr>
+<td align="center">📬</td>
+<td><strong><a href="https://github.com/julioc-barros/imap-mail-mcp">imap-mail-mcp</a></strong><br>Servidor MCP que conecta IA (Claude e outros) a qualquer caixa de e-mail IMAP/SMTP — multiconta, sem depender de serviço de terceiro.</td>
+</tr>
+<tr>
+<td align="center">🧹</td>
+<td><strong><a href="https://github.com/julioc-barros/CleanWin">CleanWin</a></strong><br>Ferramenta em PowerShell com interface gráfica para manutenção e suporte técnico de Windows: limpeza, diagnóstico e automação de tarefas que normalmente um técnico faria na mão.</td>
+</tr>
+</table>
 
----
+<br>
 
-<p align="center"><sub>Sobre mim, não propaganda de tecnologia — o que importa aqui são os projetos.</sub></p>
+## 🛠️ Stack e ferramentas
+
+**Protheus / ERP**
+<br>
+<img src="https://img.shields.io/badge/ADVPL-004A80?style=flat-square" alt="ADVPL"> <img src="https://img.shields.io/badge/TLPP-004A80?style=flat-square" alt="TLPP"> <img src="https://img.shields.io/badge/Protheus%20MVC-004A80?style=flat-square" alt="Protheus MVC"> <img src="https://img.shields.io/badge/REST%20(TLPP)-004A80?style=flat-square" alt="REST TLPP"> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
+
+**Sistemas, automação e engenharia reversa**
+<br>
+<img src="https://skillicons.dev/icons?i=rust,swift,powershell,python,git,windows,linux" alt="stack icons" />
+
+**IA e agentes**
+<br>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" alt="MCP"> <img src="https://img.shields.io/badge/Orquestração%20de%20Agentes-6E56CF?style=flat-square" alt="Orquestração de agentes">
+
+<br>
+
+## 📊 GitHub
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=julioc-barros&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&icon_color=2AA198" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=julioc-barros&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+</div>
+
+<div align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=julioc-barros&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+<br>
+
+<div align="center">
+<sub>Sobre mim, não propaganda de tecnologia — o que importa aqui são os projetos.</sub>
+</div>
