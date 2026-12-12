@@ -57,14 +57,21 @@ Fora do expediente, o hobby é entender hardware fechado por dentro: capturar tr
 
 ## 🔐 Segurança da informação
 
-Interesse próprio por cibersegurança e hacking ético, com cursos concluídos:
+Interesse próprio por cibersegurança e hacking ético.
+
+**Certificações (IBSEC — Instituto Brasileiro de Cibersegurança)**
+
+<table>
+<tr><td>🧑‍💻</td><td><strong>Hacker Ético Associado</strong> — aprovado em 02/02/2023 · identificador <code>96340974</code></td></tr>
+<tr><td>🌐</td><td><strong>Fundamentos em Redes</strong> — aprovado em 02/02/2023 · identificador <code>43172593</code></td></tr>
+<tr><td>🔒</td><td><strong>Fundamentos em Cibersegurança</strong> — aprovado em 20/11/2022 · identificador <code>63110973</code></td></tr>
+<tr><td>✅</td><td><strong>Boas Práticas de Cibersegurança</strong> (Cybersecurity Awareness) — aprovado em 18/11/2022 · identificador <code>46338655</code></td></tr>
+</table>
+
+**Cursos**
 
 <table>
 <tr><td>🛡️</td><td><strong>Técnicas de Invasão</strong> — Grupo Fragax Tecnologia (jan/2020 – jan/2021)</td></tr>
-<tr><td>🧑‍💻</td><td><strong>Hacker Ético Associado</strong></td></tr>
-<tr><td>🔒</td><td><strong>Fundamentos em Cibersegurança</strong></td></tr>
-<tr><td>✅</td><td><strong>Boas Práticas de Cibersegurança</strong></td></tr>
-<tr><td>🌐</td><td><strong>Fundamentos em Redes</strong></td></tr>
 </table>
 
 <img src="https://img.shields.io/badge/Pentest-000000?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="Pentest"> <img src="https://img.shields.io/badge/Ethical%20Hacking-000000?style=flat-square&logo=linux&logoColor=9FEF00" alt="Ethical Hacking"> <img src="https://img.shields.io/badge/Kali%20Linux-000000?style=flat-square&logo=kalilinux&logoColor=557C94" alt="Kali Linux">
@@ -76,6 +83,10 @@ Interesse próprio por cibersegurança e hacking ético, com cursos concluídos:
 **Protheus / ERP**
 <br>
 <img src="https://img.shields.io/badge/ADVPL-004A80?style=flat-square" alt="ADVPL"> <img src="https://img.shields.io/badge/TLPP-004A80?style=flat-square" alt="TLPP"> <img src="https://img.shields.io/badge/Protheus%20MVC-004A80?style=flat-square" alt="Protheus MVC"> <img src="https://img.shields.io/badge/REST%20(TLPP)-004A80?style=flat-square" alt="REST TLPP"> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
+
+**Desenvolvimento web**
+<br>
+<img src="https://skillicons.dev/icons?i=php,laravel" alt="PHP e Laravel" />
 
 **Sistemas, automação e engenharia reversa**
 <br>
