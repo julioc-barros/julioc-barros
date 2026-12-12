@@ -33,11 +33,11 @@ Fora do expediente, o hobby é entender hardware fechado por dentro: capturar tr
 <table>
 <tr>
 <td width="60" align="center">🖱️</td>
-<td><strong>MouseHub</strong><br>Driver independente em Rust para mouses gamer (Redragon M815, Attack Shark X11) sem suporte decente no Windows — protocolo USB/2.4G reverso-engenheirado por decompilação e instrumentação com Frida, confirmado byte a byte no hardware real.<br><sub><em>em breve — repositório ainda privado</em></sub></td>
+<td><strong><a href="https://github.com/julioc-barros/MouseHub">MouseHub</a></strong><br>Driver independente em Rust para mouses gamer (Redragon M815, Attack Shark X11) sem suporte decente no Windows — protocolo USB/2.4G reverso-engenheirado por decompilação e instrumentação com Frida, confirmado byte a byte no hardware real.</td>
 </tr>
 <tr>
 <td align="center">🏍️</td>
-<td><strong>MotoBridge</strong><br>App de iPhone que manda navegação (MapKit) e telemetria para o painel BLE de uma Shineray Urban 150, sem o app oficial — protocolo binário proprietário descoberto a partir de captura de tráfego BLE/WiFi real.<br><sub><em>em breve — repositório ainda privado</em></sub></td>
+<td><strong><a href="https://github.com/julioc-barros/MotoBridge">MotoBridge</a></strong><br>App de iPhone que manda navegação (MapKit) e telemetria para o painel BLE de uma Shineray Urban 150, sem o app oficial — protocolo binário proprietário descoberto a partir de captura de tráfego BLE/WiFi real.</td>
 </tr>
 <tr>
 <td align="center">📄</td>
