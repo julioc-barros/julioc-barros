@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2AA198&center=true&vCenter=true&width=600&lines=Gestor+de+TI+%40+Kropneus;Dev+Protheus+(ADVPL%2FTLPP);Engenharia+reversa+de+hardware+%3A)" alt="typing banner" />
 
 <p>
-  <a href="https://www.linkedin.com/in/julio-cesar-3b751a1a7/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/julioc-barros/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 </div>
@@ -41,7 +41,7 @@ Fora do expediente, o hobby é entender hardware fechado por dentro: capturar tr
 </tr>
 <tr>
 <td align="center">📄</td>
-<td><strong>html2pdf-advpl-tlpp</strong><br>Conversor de HTML+CSS para PDF escrito 100% em ADVPL/TLPP para o Protheus — sem navegador, sem <code>wkhtmltopdf</code>, sem nada instalado no servidor.<br><sub><em>ainda não publicado</em></sub></td>
+<td><strong><a href="https://github.com/julioc-barros/html2pdf-advpl-tlpp">html2pdf-advpl-tlpp</a></strong><br>Conversor de HTML+CSS para PDF escrito 100% em ADVPL/TLPP para o Protheus — sem navegador, sem <code>wkhtmltopdf</code>, sem nada instalado no servidor. Boleto com Pix, painel executivo, proposta de várias páginas, crachás e etiquetas prontos como exemplo; roda em AppServer Windows e Linux.</td>
 </tr>
 <tr>
 <td align="center">📬</td>
